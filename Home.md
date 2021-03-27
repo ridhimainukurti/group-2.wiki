@@ -1,1 +1,1 @@
-Welcome to the group-2 wiki! Here is our project plan below!
+Welcome to the group-2 wiki! You can find our project plan to the right.
